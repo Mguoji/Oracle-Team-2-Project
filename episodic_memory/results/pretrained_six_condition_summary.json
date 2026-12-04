@@ -1,0 +1,232 @@
+{
+  "primary_metric": "joint_pair_accuracy",
+  "validation_selection_metric": "joint_pair_accuracy",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "note": "Unweighted means across overlapping conversation splits; SD/ranges are descriptive, not confidence intervals.",
+  "methods": {
+    "popularity": {
+      "joint_pair_accuracy": {
+        "no_memory": {
+          "mean": 0.032964709203839634,
+          "split_sd": 0.032396536339933,
+          "minimum": 0.0,
+          "maximum": 0.08333333333333333
+        },
+        "with_memory": {
+          "mean": 0.3045301832163563,
+          "split_sd": 0.09731673026027825,
+          "minimum": 0.1935483870967742,
+          "maximum": 0.5
+        },
+        "improvement": {
+          "mean": 0.27156547401251663,
+          "split_sd": 0.0924559696820087,
+          "minimum": 0.17857142857142855,
+          "maximum": 0.45454545454545453
+        },
+        "splits_improved": 10,
+        "splits_tied": 0,
+        "splits_worsened": 0
+      },
+      "target_top1_accuracy": {
+        "no_memory": {
+          "mean": 0.0813477463660759,
+          "split_sd": 0.055056089077098865,
+          "minimum": 0.0,
+          "maximum": 0.17857142857142858
+        },
+        "with_memory": {
+          "mean": 0.512642634101187,
+          "split_sd": 0.12115140536278632,
+          "minimum": 0.32,
+          "maximum": 0.6818181818181818
+        },
+        "improvement": {
+          "mean": 0.43129488773511115,
+          "split_sd": 0.11192340647611052,
+          "minimum": 0.24,
+          "maximum": 0.5909090909090909
+        },
+        "splits_improved": 10,
+        "splits_tied": 0,
+        "splits_worsened": 0
+      },
+      "target_top5_accuracy": {
+        "no_memory": {
+          "mean": 0.42395964871913994,
+          "split_sd": 0.07720606674361015,
+          "minimum": 0.24,
+          "maximum": 0.5172413793103449
+        },
+        "with_memory": {
+          "mean": 0.7599223934325254,
+          "split_sd": 0.11057884177182337,
+          "minimum": 0.625,
+          "maximum": 0.9642857142857143
+        },
+        "improvement": {
+          "mean": 0.33596274471338555,
+          "split_sd": 0.10640921280552086,
+          "minimum": 0.1935483870967742,
+          "maximum": 0.4642857142857143
+        },
+        "splits_improved": 10,
+        "splits_tied": 0,
+        "splits_worsened": 0
+      }
+    },
+    "tfidf": {
+      "joint_pair_accuracy": {
+        "no_memory": {
+          "mean": 0.12726079321741168,
+          "split_sd": 0.07069697626736003,
+          "minimum": 0.0,
+          "maximum": 0.2222222222222222
+        },
+        "with_memory": {
+          "mean": 0.3371840676738389,
+          "split_sd": 0.10193203819832308,
+          "minimum": 0.1935483870967742,
+          "maximum": 0.5
+        },
+        "improvement": {
+          "mean": 0.20992327445642722,
+          "split_sd": 0.10868694429438443,
+          "minimum": 0.03225806451612903,
+          "maximum": 0.391304347826087
+        },
+        "splits_improved": 10,
+        "splits_tied": 0,
+        "splits_worsened": 0
+      },
+      "target_top1_accuracy": {
+        "no_memory": {
+          "mean": 0.25891682479990746,
+          "split_sd": 0.06663729641334716,
+          "minimum": 0.13793103448275862,
+          "maximum": 0.35714285714285715
+        },
+        "with_memory": {
+          "mean": 0.5470440892177846,
+          "split_sd": 0.13571638651370113,
+          "minimum": 0.3448275862068966,
+          "maximum": 0.6956521739130435
+        },
+        "improvement": {
+          "mean": 0.28812726441787717,
+          "split_sd": 0.11489152392325665,
+          "minimum": 0.09677419354838707,
+          "maximum": 0.4782608695652174
+        },
+        "splits_improved": 10,
+        "splits_tied": 0,
+        "splits_worsened": 0
+      },
+      "target_top5_accuracy": {
+        "no_memory": {
+          "mean": 0.6858039492100526,
+          "split_sd": 0.10259675420005923,
+          "minimum": 0.5517241379310345,
+          "maximum": 0.8260869565217391
+        },
+        "with_memory": {
+          "mean": 0.8325899719460197,
+          "split_sd": 0.06859264175268827,
+          "minimum": 0.7096774193548387,
+          "maximum": 0.9285714285714286
+        },
+        "improvement": {
+          "mean": 0.14678602273596714,
+          "split_sd": 0.13090243393182494,
+          "minimum": 0.0,
+          "maximum": 0.3571428571428572
+        },
+        "splits_improved": 9,
+        "splits_tied": 1,
+        "splits_worsened": 0
+      }
+    },
+    "sentence_transformer": {
+      "joint_pair_accuracy": {
+        "no_memory": {
+          "mean": 0.31691664703886013,
+          "split_sd": 0.11427254113729239,
+          "minimum": 0.13793103448275862,
+          "maximum": 0.5454545454545454
+        },
+        "with_memory": {
+          "mean": 0.3818064357478199,
+          "split_sd": 0.11397012867134333,
+          "minimum": 0.20689655172413793,
+          "maximum": 0.5909090909090909
+        },
+        "improvement": {
+          "mean": 0.06488978870895978,
+          "split_sd": 0.04881699099383367,
+          "minimum": -0.03225806451612906,
+          "maximum": 0.13043478260869568
+        },
+        "splits_improved": 9,
+        "splits_tied": 0,
+        "splits_worsened": 1
+      },
+      "target_top1_accuracy": {
+        "no_memory": {
+          "mean": 0.559693485066339,
+          "split_sd": 0.12182160285013342,
+          "minimum": 0.3448275862068966,
+          "maximum": 0.7272727272727273
+        },
+        "with_memory": {
+          "mean": 0.632566606225817,
+          "split_sd": 0.11077696561576314,
+          "minimum": 0.4838709677419355,
+          "maximum": 0.8181818181818182
+        },
+        "improvement": {
+          "mean": 0.07287312115947797,
+          "split_sd": 0.11053408407045542,
+          "minimum": -0.07407407407407407,
+          "maximum": 0.28571428571428575
+        },
+        "splits_improved": 6,
+        "splits_tied": 2,
+        "splits_worsened": 2
+      },
+      "target_top5_accuracy": {
+        "no_memory": {
+          "mean": 0.7971407817131326,
+          "split_sd": 0.12281848731781614,
+          "minimum": 0.5862068965517241,
+          "maximum": 0.9545454545454546
+        },
+        "with_memory": {
+          "mean": 0.8488390353652481,
+          "split_sd": 0.09865155408572546,
+          "minimum": 0.6896551724137931,
+          "maximum": 1.0
+        },
+        "improvement": {
+          "mean": 0.051698253652115445,
+          "split_sd": 0.04882720783181383,
+          "minimum": -0.04347826086956519,
+          "maximum": 0.11111111111111116
+        },
+        "splits_improved": 8,
+        "splits_tied": 1,
+        "splits_worsened": 1
+      }
+    }
+  }
+}

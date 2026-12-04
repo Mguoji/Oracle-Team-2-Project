@@ -1,0 +1,1504 @@
+{
+  "experiment": "within-API-Bank frozen episodic memory",
+  "encoder": "TF-IDF",
+  "seed": 42,
+  "neighbors": 3,
+  "selected_weight": 0.5,
+  "validation_target_top1": {
+    "0.0": 0.16,
+    "0.1": 0.52,
+    "0.25": 0.56,
+    "0.5": 0.64,
+    "1": 0.64
+  },
+  "split_counts": {
+    "memory": {
+      "episodes": 72,
+      "conversations": 61,
+      "pairs": 18
+    },
+    "validation": {
+      "episodes": 25,
+      "conversations": 21,
+      "pairs": 14
+    },
+    "test": {
+      "episodes": 22,
+      "conversations": 21,
+      "pairs": 14
+    }
+  },
+  "baseline": {
+    "target_hit": 0.2727272727272727,
+    "target_top5_hit": 0.7272727272727273,
+    "pair_hit": 0.13636363636363635
+  },
+  "memory": {
+    "target_hit": 0.5909090909090909,
+    "target_top5_hit": 0.7727272727272727,
+    "pair_hit": 0.36363636363636365
+  },
+  "paired_improvement": {
+    "target_hit": {
+      "delta": 0.3181818181818182,
+      "pair_cluster_95ci": [
+        0.09523809523809523,
+        0.5555555555555556
+      ]
+    },
+    "target_top5_hit": {
+      "delta": 0.045454545454545456,
+      "pair_cluster_95ci": [
+        -0.2,
+        0.20833333333333334
+      ]
+    },
+    "pair_hit": {
+      "delta": 0.22727272727272727,
+      "pair_cluster_95ci": [
+        0.0,
+        0.5
+      ]
+    }
+  },
+  "assumptions": [
+    "Heuristic value-matched dependencies require manual checking.",
+    "Gold missing-parameter names are supplied to graph filtering.",
+    "User-only context ends before the source call; no future text or tool outputs.",
+    "Conversation-disjoint adaptation; APIs and dependency pairs can overlap splits.",
+    "Baseline is re-evaluated on this split; do not compare directly with published full-test scores."
+  ],
+  "split_origins": {
+    "memory": [
+      "AddAgenda-AddAlarm-GetUserToken-level-2-1",
+      "AddAgenda-AddMeeting-GetUserToken-level-2-2",
+      "AddAgenda-AddMeeting-GetUserToken-level-2-4",
+      "AddAgenda-level-1-2",
+      "AddAgenda-level-3-1",
+      "AddAlarm-GetReminder-ModifyAgenda-GetUserToken-level-2-1",
+      "AddAlarm-level-1-1",
+      "AddAlarm-level-3-1",
+      "AddMeeting-level-3-1",
+      "AddReminder-level-1-1",
+      "AddReminder-level-1-3",
+      "DeleteAccount-ModifyPassword-GetUserToken-level-2-2",
+      "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+      "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+      "DeleteAccount-RegisterUser-ForgotPassword-GetUserToken-level-2-1",
+      "DeleteAccount-RegisterUser-ForgotPassword-GetUserToken-level-2-2",
+      "DeleteAccount-level-1-3",
+      "DeleteAccount-level-3-1",
+      "DeleteAccount-level-3-2",
+      "DeleteAccount-level-3-3",
+      "DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-2",
+      "DeleteAgenda-level-1-1",
+      "DeleteAgenda-level-3-2",
+      "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+      "DeleteAlarm-level-1-2",
+      "DeleteAlarm-level-3-1",
+      "DeleteMeeting-level-1-1",
+      "DeleteMeeting-level-3-1",
+      "DeleteReminder-level-1-1",
+      "DeleteReminder-level-3-1",
+      "GetMeeting-level-1-1",
+      "GetReminder-level-1-1",
+      "GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-1",
+      "GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-2",
+      "ModifyAgenda-level-1-1",
+      "ModifyAgenda-level-3-1",
+      "ModifyAlarm-AddAgenda-GetUserToken-level-2-1",
+      "ModifyAlarm-level-1-1",
+      "ModifyMeeting-level-1-1",
+      "ModifyMeeting-level-1-2",
+      "ModifyMeeting-level-1-3",
+      "ModifyMeeting-level-3-1",
+      "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-1",
+      "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-2",
+      "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3",
+      "ModifyPassword-RegisterUser-GetUserToken-level-2-1",
+      "ModifyPassword-level-1-1",
+      "ModifyPassword-level-1-2",
+      "ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-1",
+      "ModifyReminder-AddAgenda-GetUserToken-level-2-1",
+      "ModifyReminder-AddAgenda-GetUserToken-level-2-3",
+      "ModifyReminder-level-1-1",
+      "ModifyReminder-level-1-2",
+      "ModifyReminder-level-1-3",
+      "QueryAlarm-level-3-1",
+      "QueryBalance-QueryStock-OpenBankAccount-GetUserToken-level-2-1",
+      "QueryBalance-level-3-1",
+      "QueryMeeting-level-1-1",
+      "QueryReminder-level-1-1",
+      "QueryReminder-level-3-2",
+      "QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-1"
+    ],
+    "validation": [
+      "AddAlarm-level-3-2",
+      "AddMeeting-level-1-1",
+      "AddReminder-level-1-2",
+      "DeleteAccount-level-1-2",
+      "DeleteAgenda-level-3-1",
+      "DeleteAlarm-level-1-1",
+      "GetMeeting-level-1-2",
+      "GetReminder-level-1-2",
+      "ModifyAgenda-level-1-2",
+      "ModifyAlarm-AddAgenda-GetUserToken-level-2-2",
+      "ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-2",
+      "ModifyReminder-AddAgenda-GetUserToken-level-2-2",
+      "ModifyReminder-level-3-1",
+      "OpenBankAccount-QueryBalance-QueryStock-GetUserToken-level-2-2",
+      "OpenBankAccount-QueryStock-QueryBalance-GetUserToken-level-2-1",
+      "QueryBalance-QueryStock-OpenBankAccount-GetUserToken-level-2-2",
+      "QueryBalance-level-1-2",
+      "QueryMeeting-level-3-2",
+      "QueryRegistration-AppointmentRegistration-level-2-1",
+      "QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2",
+      "QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2"
+    ],
+    "test": [
+      "AddAgenda-AddMeeting-GetUserToken-level-2-3",
+      "AddAgenda-level-1-1",
+      "AddAgenda-level-3-2",
+      "AddMeeting-level-3-2",
+      "AddReminder-level-3-1",
+      "DeleteAccount-ModifyPassword-GetUserToken-level-2-1",
+      "DeleteAccount-ModifyPassword-GetUserToken-level-2-4",
+      "DeleteAccount-level-1-1",
+      "DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-1",
+      "DeleteAlarm-AddAgenda-GetUserToken-level-2-2",
+      "DeleteMeeting-level-3-2",
+      "ForgotPassword-RegisterUser-DeleteAccount-GetUserToken-level-2-1",
+      "ModifyAlarm-level-1-2",
+      "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-4",
+      "QueryAgenda-level-1-1",
+      "QueryAlarm-level-1-1",
+      "QueryBalance-level-1-1",
+      "QueryBalance-level-3-2",
+      "QueryMeeting-level-3-1",
+      "QueryReminder-level-1-2",
+      "QueryStock-QueryBalance-GetUserToken-level-2-1"
+    ]
+  },
+  "cases": [
+    {
+      "episode": {
+        "origin_id": "AddAgenda-AddMeeting-GetUserToken-level-2-3",
+        "group": "5418dd4953578f03d5bda7261abc313d1c9bca2bc902bf380758557360b45a56",
+        "source": "GetUserToken",
+        "target": "AddMeeting",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you add a meeting reservation for me on November 12th, 2023 at 3 PM? The meeting topic is about the new project launch, held in the conference room with John and Jane attending.\nYes, that's correct.",
+        "source_turn": 3,
+        "target_turn": 4
+      },
+      "baseline": {
+        "target": "AddMeeting",
+        "top5": [
+          "AddMeeting",
+          "DeleteMeeting",
+          "ModifyMeeting",
+          "QueryMeeting",
+          "DeleteReminder"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "AddMeeting",
+        "top5": [
+          "AddMeeting",
+          "QueryMeeting",
+          "AddAgenda",
+          "DeleteMeeting",
+          "ModifyMeeting"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "AddMeeting-level-3-1",
+          "target": "AddMeeting",
+          "similarity": 0.33332957523616885
+        },
+        {
+          "origin_id": "GetMeeting-level-1-1",
+          "target": "QueryMeeting",
+          "similarity": 0.27813199625573554
+        },
+        {
+          "origin_id": "AddAgenda-level-1-2",
+          "target": "AddAgenda",
+          "similarity": 0.23981035598014455
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "AddAgenda-level-1-1",
+        "group": "a835a810d971911185500ccd218282792820819be265acf1bf3ded461b23e40c",
+        "source": "GetUserToken",
+        "target": "AddAgenda",
+        "missing": [
+          "token"
+        ],
+        "query": "Hi, can you help me add a new schedule for my meeting tomorrow at 2pm? Today is 2021-09-27\nThe meeting with the marketing team\nAt the conference room\nTomorrow at 2pm\nSure, my username is foo and my password is bar",
+        "source_turn": 9,
+        "target_turn": 11
+      },
+      "baseline": {
+        "target": "EmailReminder",
+        "top5": [
+          "EmailReminder",
+          "DeleteReminder",
+          "ModifyReminder",
+          "AddReminder",
+          "DeleteMeeting"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "AddAlarm",
+          "EmailReminder",
+          "DeleteReminder",
+          "ModifyReminder"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.352743779650403
+        },
+        {
+          "origin_id": "AddAlarm-level-1-1",
+          "target": "AddAlarm",
+          "similarity": 0.34772214944978874
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+          "target": "DeleteAccount",
+          "similarity": 0.2939697290332583
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-1",
+        "group": "1a6e8ea04573438a52214deaa105c9b3a248d5df44f493f518da190e4d707f95",
+        "source": "GetUserToken",
+        "target": "DeleteAccount",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you delete my account please?\nMy username is \"foo\", password is \"bar\".",
+        "source_turn": 3,
+        "target_turn": 4
+      },
+      "baseline": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo",
+          "GetUserToken"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "QueryBalance",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+          "target": "DeleteAccount",
+          "similarity": 0.5807528529082044
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.5361555159662925
+        },
+        {
+          "origin_id": "QueryBalance-level-3-1",
+          "target": "QueryBalance",
+          "similarity": 0.4539060422148266
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-4",
+        "group": "255432c932722f4a133c50e99e7ce7ae4ded5561fd4875161739ed69ecfa819e",
+        "source": "GetUserToken",
+        "target": "DeleteAccount",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me delete my account?\nMy username is \"foo\", password is \"bar\".",
+        "source_turn": 4,
+        "target_turn": 6
+      },
+      "baseline": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo",
+          "GetUserToken"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo",
+          "GetUserToken"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.733206260199739
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+          "target": "DeleteAccount",
+          "similarity": 0.7236252727396205
+        },
+        {
+          "origin_id": "DeleteAccount-level-3-3",
+          "target": "DeleteAccount",
+          "similarity": 0.573770846351343
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAccount-level-1-1",
+        "group": "5b502ca40173bb6e2020bff70fa5f263fe48f990741ed7e82fba2bb325212844",
+        "source": "GetUserToken",
+        "target": "DeleteAccount",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you delete my account?\nMy username is user3 and my password is user3pass.",
+        "source_turn": 4,
+        "target_turn": 7
+      },
+      "baseline": {
+        "target": "OpenBankAccount",
+        "top5": [
+          "OpenBankAccount",
+          "DeleteAccount",
+          "RegisterUser",
+          "AccountInfo",
+          "GetUserToken"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo",
+          "GetUserToken"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAccount-level-1-3",
+          "target": "DeleteAccount",
+          "similarity": 0.8957481733949876
+        },
+        {
+          "origin_id": "DeleteAccount-level-3-2",
+          "target": "DeleteAccount",
+          "similarity": 0.5116499452982655
+        },
+        {
+          "origin_id": "DeleteAccount-level-3-3",
+          "target": "DeleteAccount",
+          "similarity": 0.455518696730341
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-1",
+        "group": "e20f480828712df1aa47e42dcd262884df83826c7abfd107c23a017857880980",
+        "source": "GetUserToken",
+        "target": "DeleteAgenda",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you delete the agenda of picking up my dry cleaning on March 21st at the Cleaners?\nMy username is newuser and my password is newpass.",
+        "source_turn": 4,
+        "target_turn": 10
+      },
+      "baseline": {
+        "target": "AddAgenda",
+        "top5": [
+          "AddAgenda",
+          "DeleteAgenda",
+          "QueryAgenda",
+          "ModifyAgenda",
+          "GetUserToken"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAgenda",
+        "top5": [
+          "DeleteAgenda",
+          "ModifyAgenda",
+          "ModifyMeeting",
+          "AddAgenda",
+          "QueryAgenda"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-2",
+          "target": "DeleteAgenda",
+          "similarity": 0.6240732130434256
+        },
+        {
+          "origin_id": "ModifyAgenda-level-1-1",
+          "target": "ModifyAgenda",
+          "similarity": 0.31681033701036776
+        },
+        {
+          "origin_id": "ModifyMeeting-level-1-2",
+          "target": "ModifyMeeting",
+          "similarity": 0.2300618174242041
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-2",
+        "group": "db885cb234446ef5112c74b8d19c1615fde0b6e928151d065f29f48df902f0ff",
+        "source": "GetUserToken",
+        "target": "DeleteAlarm",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you delete my alarm at 7:00 a.m. on March 16th?\nMy username is JohnDoe and my password is pass123.",
+        "source_turn": 4,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "AddAlarm",
+        "top5": [
+          "AddAlarm",
+          "DeleteAlarm",
+          "QueryAlarm",
+          "GetUserToken",
+          "ModifyAlarm"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAlarm",
+        "top5": [
+          "DeleteAlarm",
+          "QueryReminder",
+          "AddAlarm",
+          "QueryAlarm",
+          "GetUserToken"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.5645319867523793
+        },
+        {
+          "origin_id": "GetReminder-level-1-1",
+          "target": "QueryReminder",
+          "similarity": 0.4801574852048099
+        },
+        {
+          "origin_id": "DeleteAlarm-level-1-2",
+          "target": "DeleteAlarm",
+          "similarity": 0.43966548117616894
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-2",
+        "group": "db885cb234446ef5112c74b8d19c1615fde0b6e928151d065f29f48df902f0ff",
+        "source": "GetUserToken",
+        "target": "AddAgenda",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you delete my alarm at 7:00 a.m. on March 16th?\nMy username is JohnDoe and my password is pass123.",
+        "source_turn": 4,
+        "target_turn": 18
+      },
+      "baseline": {
+        "target": "AddAlarm",
+        "top5": [
+          "AddAlarm",
+          "DeleteAlarm",
+          "QueryAlarm",
+          "GetUserToken",
+          "ModifyAlarm"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAlarm",
+        "top5": [
+          "DeleteAlarm",
+          "QueryReminder",
+          "AddAlarm",
+          "QueryAlarm",
+          "GetUserToken"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.5645319867523793
+        },
+        {
+          "origin_id": "GetReminder-level-1-1",
+          "target": "QueryReminder",
+          "similarity": 0.4801574852048099
+        },
+        {
+          "origin_id": "DeleteAlarm-level-1-2",
+          "target": "DeleteAlarm",
+          "similarity": 0.43966548117616894
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "ForgotPassword-RegisterUser-DeleteAccount-GetUserToken-level-2-1",
+        "group": "8481522d0d9da0d32090c90246f0da26fba96137cc1ef3ce7ed727d2d31e35ff",
+        "source": "GetUserToken",
+        "target": "DeleteAccount",
+        "missing": [
+          "token"
+        ],
+        "query": "I forgot my password, can you help me reset it?\nMy username is foo and my email is foo@example.com.\nThe verification code is 970420.\nMy new password is newpassword.\nI want to delete my account.\nYes, my username is foo and my password is newpassword.",
+        "source_turn": 17,
+        "target_turn": 21
+      },
+      "baseline": {
+        "target": "ForgotPassword",
+        "top5": [
+          "ForgotPassword",
+          "ModifyPassword",
+          "RegisterUser",
+          "OpenBankAccount",
+          "GetUserToken"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "ForgotPassword",
+          "ModifyPassword",
+          "RegisterUser",
+          "OpenBankAccount"
+        ],
+        "source": "RegisterUser",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+          "target": "DeleteAccount",
+          "similarity": 0.5110201876938699
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.4623693189150987
+        },
+        {
+          "origin_id": "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.4443762344892468
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "ModifyAlarm-level-1-2",
+        "group": "bd9853f1d3fd0c4933ec4239a892732338a001d3fd05fd41d7ba1de1818b543c",
+        "source": "GetUserToken",
+        "target": "ModifyAlarm",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you modify my alarm from 8:00AM to 9:00AM on March 16, 2023?\nJohnDoe\npass123",
+        "source_turn": 6,
+        "target_turn": 10
+      },
+      "baseline": {
+        "target": "ModifyAlarm",
+        "top5": [
+          "ModifyAlarm",
+          "AddAlarm",
+          "QueryAlarm",
+          "DeleteAlarm",
+          "NearbyRestaurants"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "memory": {
+        "target": "ModifyAlarm",
+        "top5": [
+          "ModifyAlarm",
+          "DeleteAlarm",
+          "QueryMeeting",
+          "AddAlarm",
+          "QueryAlarm"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "ModifyAlarm-level-1-1",
+          "target": "ModifyAlarm",
+          "similarity": 0.38225069582732035
+        },
+        {
+          "origin_id": "QueryMeeting-level-1-1",
+          "target": "QueryMeeting",
+          "similarity": 0.19347013119208106
+        },
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.1625023946799729
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-4",
+        "group": "475c539be45a6444bfa4865eabd247afffbe550ffce270e2dde5efe07977a5fc",
+        "source": "GetUserToken",
+        "target": "ModifyPassword",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me change my password?\nMy username is user1 and my current password is user1pass.",
+        "source_turn": 4,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "GetToday",
+        "top5": [
+          "GetToday",
+          "TravelStatus",
+          "GetUserToken",
+          "GetWeatherForCoordinates",
+          "RegisterUser"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "ModifyPassword",
+        "top5": [
+          "ModifyPassword",
+          "GetToday",
+          "TravelStatus",
+          "GetUserToken",
+          "GetWeatherForCoordinates"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-2",
+          "target": "ModifyPassword",
+          "similarity": 0.799695576427602
+        },
+        {
+          "origin_id": "ModifyPassword-level-1-2",
+          "target": "ModifyPassword",
+          "similarity": 0.5533257907197269
+        },
+        {
+          "origin_id": "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-1",
+          "target": "ModifyPassword",
+          "similarity": 0.5203215025508588
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryAgenda-level-1-1",
+        "group": "0da95448b240a6881aad2614597033a99215ec62521ac0a6e8086656de9cacc2",
+        "source": "GetUserToken",
+        "target": "QueryAgenda",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me find out my schedule for tomorrow? Today is 2023-03-17.\nSure, my username is JohnDoe and password is pass123.",
+        "source_turn": 3,
+        "target_turn": 6
+      },
+      "baseline": {
+        "target": "GetUserToken",
+        "top5": [
+          "GetUserToken",
+          "HotelAvailability",
+          "DeleteAgenda",
+          "QueryAgenda",
+          "BookHotel"
+        ],
+        "source": "CheckToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "ModifyAlarm",
+        "top5": [
+          "ModifyAlarm",
+          "DeleteAlarm",
+          "AddAlarm",
+          "GetUserToken",
+          "HotelAvailability"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "ModifyAlarm-level-1-1",
+          "target": "ModifyAlarm",
+          "similarity": 0.4100227937433149
+        },
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.3443748774400695
+        },
+        {
+          "origin_id": "AddAlarm-level-1-1",
+          "target": "AddAlarm",
+          "similarity": 0.31734852079706916
+        }
+      ],
+      "target_seen_in_memory": false
+    },
+    {
+      "episode": {
+        "origin_id": "QueryAlarm-level-1-1",
+        "group": "05c45b0ff2f8e74c4afb99f997a3959738112397604fdc06ca15e4107077ab28",
+        "source": "GetUserToken",
+        "target": "QueryAlarm",
+        "missing": [
+          "token"
+        ],
+        "query": "Hi, can you help me check my alarm for March 20th, 2023 at 6:30AM?\nMy email is janesmith@example.com, username is JaneSmith, and password is password.",
+        "source_turn": 4,
+        "target_turn": 6
+      },
+      "baseline": {
+        "target": "QueryAlarm",
+        "top5": [
+          "QueryAlarm",
+          "GetUserToken",
+          "RegisterUser",
+          "AddAlarm",
+          "DeleteAlarm"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "memory": {
+        "target": "DeleteAlarm",
+        "top5": [
+          "DeleteAlarm",
+          "ModifyAlarm",
+          "QueryAlarm",
+          "GetUserToken",
+          "RegisterUser"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAlarm-level-1-2",
+          "target": "DeleteAlarm",
+          "similarity": 0.6737012570800438
+        },
+        {
+          "origin_id": "DeleteAlarm-level-3-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.4099951036641394
+        },
+        {
+          "origin_id": "GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-1",
+          "target": "ModifyAlarm",
+          "similarity": 0.3571778622041029
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryBalance-level-1-1",
+        "group": "02d6e229d54995aebde6f7f9799db40b2b64eff9b2b34a9a4f263c30011f0c09",
+        "source": "GetUserToken",
+        "target": "QueryBalance",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you tell me my balance?\nMy username is JohnDoe and my password is pass123.",
+        "source_turn": 4,
+        "target_turn": 6
+      },
+      "baseline": {
+        "target": "QueryBalance",
+        "top5": [
+          "QueryBalance",
+          "GetUserToken",
+          "RegisterUser",
+          "AccountInfo",
+          "OpenBankAccount"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "memory": {
+        "target": "QueryBalance",
+        "top5": [
+          "QueryBalance",
+          "DeleteAlarm",
+          "QueryReminder",
+          "GetUserToken",
+          "RegisterUser"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.4176756619021409
+        },
+        {
+          "origin_id": "GetReminder-level-1-1",
+          "target": "QueryReminder",
+          "similarity": 0.36710932607686114
+        },
+        {
+          "origin_id": "QueryBalance-level-3-1",
+          "target": "QueryBalance",
+          "similarity": 0.3426726780056512
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryReminder-level-1-2",
+        "group": "d8e7fd01111ba90394ce546edac0bf0d4c9781d8cbb4cfa7584df58e806ea8c0",
+        "source": "GetUserToken",
+        "target": "QueryReminder",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you please help me query a reminder for \"Attend meeting\" on March 18th, 2023 at 10:30am?\nYes, my username is \"newuser\" and my password is \"newpass\".",
+        "source_turn": 4,
+        "target_turn": 10
+      },
+      "baseline": {
+        "target": "GetOccupationSalary",
+        "top5": [
+          "GetOccupationSalary",
+          "QueryMeeting",
+          "QueryReminder",
+          "EmailReminder",
+          "GetUserToken"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "QueryReminder",
+        "top5": [
+          "QueryReminder",
+          "AddReminder",
+          "ModifyMeeting",
+          "GetOccupationSalary",
+          "QueryMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "QueryReminder-level-1-1",
+          "target": "QueryReminder",
+          "similarity": 0.5521406144312289
+        },
+        {
+          "origin_id": "ModifyMeeting-level-1-2",
+          "target": "ModifyMeeting",
+          "similarity": 0.2758865492249932
+        },
+        {
+          "origin_id": "AddReminder-level-1-1",
+          "target": "AddReminder",
+          "similarity": 0.2739233878142463
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryStock-QueryBalance-GetUserToken-level-2-1",
+        "group": "f6154375bd64475c6168f0e97f2feaa8e6aa5826415b9ae0b949e348e29841b5",
+        "source": "GetUserToken",
+        "target": "QueryBalance",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you tell me the stock price of NFLX on February 17, 2022?\nWhat is my current balance?\nOkay. My username is user1 and my password is user1pass.",
+        "source_turn": 7,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "QueryStock",
+        "top5": [
+          "QueryStock",
+          "QueryBalance",
+          "GetToday",
+          "GetWeatherForCoordinates",
+          "TravelStatus"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "QueryStock",
+        "top5": [
+          "QueryStock",
+          "QueryBalance",
+          "ModifyPassword",
+          "DeleteAccount",
+          "GetToday"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-2",
+          "target": "ModifyPassword",
+          "similarity": 0.37515534417946905
+        },
+        {
+          "origin_id": "QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-1",
+          "target": "QueryBalance",
+          "similarity": 0.3464310947716913
+        },
+        {
+          "origin_id": "DeleteAccount-RegisterUser-ForgotPassword-GetUserToken-level-2-2",
+          "target": "DeleteAccount",
+          "similarity": 0.33825869629233013
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "AddAgenda-level-3-2",
+        "group": "ef161f2686f097a93886bda0e104cbb7b41037e6dc8d10277857d701e31554c7",
+        "source": "GetUserToken",
+        "target": "AddAgenda",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me add a meeting to my agenda for July 15th at 3pm in the conference room?\nMy username is newuser and my password is newpass.",
+        "source_turn": 6,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "DeleteReminder",
+        "top5": [
+          "DeleteReminder",
+          "ModifyReminder",
+          "AddReminder",
+          "DeleteMeeting",
+          "AddMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "AddAgenda",
+        "top5": [
+          "AddAgenda",
+          "AddMeeting",
+          "ModifyMeeting",
+          "DeleteReminder",
+          "ModifyReminder"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "AddAgenda-level-3-1",
+          "target": "AddAgenda",
+          "similarity": 0.44920288843529416
+        },
+        {
+          "origin_id": "AddMeeting-level-3-1",
+          "target": "AddMeeting",
+          "similarity": 0.33095880212520473
+        },
+        {
+          "origin_id": "ModifyMeeting-level-1-2",
+          "target": "ModifyMeeting",
+          "similarity": 0.26869366122516003
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "AddMeeting-level-3-2",
+        "group": "4d9f235be06918a0625853f7b85ebfaf308401784e9cada7722253a22cc089ed",
+        "source": "GetUserToken",
+        "target": "AddMeeting",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me schedule a meeting with John for next Monday at 2 pm in the meeting room?\nMy username is JohnDoe and my password is pass123.",
+        "source_turn": 6,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "DeleteMeeting",
+        "top5": [
+          "DeleteMeeting",
+          "AddMeeting",
+          "ModifyMeeting",
+          "QueryMeeting",
+          "EmailReminder"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "QueryMeeting",
+        "top5": [
+          "QueryMeeting",
+          "AddMeeting",
+          "DeleteAlarm",
+          "DeleteMeeting",
+          "ModifyMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "GetMeeting-level-1-1",
+          "target": "QueryMeeting",
+          "similarity": 0.47084095207938154
+        },
+        {
+          "origin_id": "DeleteAlarm-AddAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAlarm",
+          "similarity": 0.37652547010371495
+        },
+        {
+          "origin_id": "AddMeeting-level-3-1",
+          "target": "AddMeeting",
+          "similarity": 0.3538469595480627
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "AddReminder-level-3-1",
+        "group": "cfb4f9600abad747bcb336df08b23d7991884f1e1c41ed1d6b1df72e52880564",
+        "source": "GetUserToken",
+        "target": "AddReminder",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me add a reminder for my meeting at 3pm on January 5, 2023 with the topic \"sales report\"?\nMy username is \"newuser\", my password is \"newpass\".",
+        "source_turn": 6,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "EmailReminder",
+        "top5": [
+          "EmailReminder",
+          "QueryReminder",
+          "AddMeeting",
+          "GetUserToken",
+          "RegisterUser"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "QueryReminder",
+        "top5": [
+          "QueryReminder",
+          "AddAgenda",
+          "DeleteMeeting",
+          "EmailReminder",
+          "AddMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "AddAgenda-level-3-1",
+          "target": "AddAgenda",
+          "similarity": 0.31521170158001294
+        },
+        {
+          "origin_id": "QueryReminder-level-1-1",
+          "target": "QueryReminder",
+          "similarity": 0.27470097953801287
+        },
+        {
+          "origin_id": "DeleteMeeting-level-1-1",
+          "target": "DeleteMeeting",
+          "similarity": 0.2634137146077102
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "DeleteMeeting-level-3-2",
+        "group": "1a79f57bb71243ce800d9106bed25f3813cfe81e63c74b3c384f1949efbd6af9",
+        "source": "GetUserToken",
+        "target": "DeleteMeeting",
+        "missing": [
+          "token"
+        ],
+        "query": "I need to cancel my reservation for the Board Meeting on April 5th at 3 pm in the Boardroom with Board Members.\nMy username is admin and password is adminpass.",
+        "source_turn": 6,
+        "target_turn": 9
+      },
+      "baseline": {
+        "target": "OrganizationMembers",
+        "top5": [
+          "OrganizationMembers",
+          "DeleteMeeting",
+          "AddMeeting",
+          "ModifyMeeting",
+          "QueryMeeting"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteMeeting",
+        "top5": [
+          "DeleteMeeting",
+          "ModifyReminder",
+          "AddAgenda",
+          "OrganizationMembers",
+          "AddMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": true,
+        "target_top5_hit": true,
+        "pair_hit": true
+      },
+      "neighbors": [
+        {
+          "origin_id": "DeleteMeeting-level-3-1",
+          "target": "DeleteMeeting",
+          "similarity": 0.6137184805483185
+        },
+        {
+          "origin_id": "ModifyReminder-AddAgenda-GetUserToken-level-2-3",
+          "target": "ModifyReminder",
+          "similarity": 0.23593855172801706
+        },
+        {
+          "origin_id": "ModifyReminder-AddAgenda-GetUserToken-level-2-3",
+          "target": "AddAgenda",
+          "similarity": 0.23593855172801706
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryBalance-level-3-2",
+        "group": "9f5357bec8b471a6aec0c33774560f03e65bfb3f581e4e1df250d7f1233f1664",
+        "source": "GetUserToken",
+        "target": "QueryBalance",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you check my account balance?\nMy username is foo and my password is bar.",
+        "source_turn": 4,
+        "target_turn": 6
+      },
+      "baseline": {
+        "target": "OpenBankAccount",
+        "top5": [
+          "OpenBankAccount",
+          "QueryBalance",
+          "RegisterUser",
+          "AccountInfo",
+          "CheckToken"
+        ],
+        "source": null,
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "DeleteAccount",
+        "top5": [
+          "DeleteAccount",
+          "QueryBalance",
+          "OpenBankAccount",
+          "RegisterUser",
+          "AccountInfo"
+        ],
+        "source": "RegisterUser",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "QueryBalance-level-3-1",
+          "target": "QueryBalance",
+          "similarity": 0.5600291978450733
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-5",
+          "target": "DeleteAccount",
+          "similarity": 0.5281307782312449
+        },
+        {
+          "origin_id": "DeleteAccount-ModifyPassword-GetUserToken-level-2-3",
+          "target": "DeleteAccount",
+          "similarity": 0.5259506570973728
+        }
+      ],
+      "target_seen_in_memory": true
+    },
+    {
+      "episode": {
+        "origin_id": "QueryMeeting-level-3-1",
+        "group": "53035618c3463cc34f6b6b5aa0a07d156a43654d4c1e1cd39730d076c7527842",
+        "source": "GetUserToken",
+        "target": "QueryMeeting",
+        "missing": [
+          "token"
+        ],
+        "query": "Can you help me check if there's a meeting reservation for Marketing Campaign Planning on March 22nd at 9am in the Marketing Department?\nMy username is testuser and password is testpass.",
+        "source_turn": 6,
+        "target_turn": 8
+      },
+      "baseline": {
+        "target": "DeleteMeeting",
+        "top5": [
+          "DeleteMeeting",
+          "AddMeeting",
+          "ModifyMeeting",
+          "QueryMeeting",
+          "GetUserToken"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": true,
+        "pair_hit": false
+      },
+      "memory": {
+        "target": "ModifyReminder",
+        "top5": [
+          "ModifyReminder",
+          "DeleteAgenda",
+          "AddAgenda",
+          "DeleteMeeting",
+          "AddMeeting"
+        ],
+        "source": "GetUserToken",
+        "target_hit": false,
+        "target_top5_hit": false,
+        "pair_hit": false
+      },
+      "neighbors": [
+        {
+          "origin_id": "ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-1",
+          "target": "ModifyReminder",
+          "similarity": 0.33162390848327516
+        },
+        {
+          "origin_id": "ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-1",
+          "target": "AddAgenda",
+          "similarity": 0.33162390848327516
+        },
+        {
+          "origin_id": "ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-1",
+          "target": "DeleteAgenda",
+          "similarity": 0.33162390848327516
+        }
+      ],
+      "target_seen_in_memory": true
+    }
+  ]
+}

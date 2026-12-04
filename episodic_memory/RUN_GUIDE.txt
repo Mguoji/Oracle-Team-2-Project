@@ -1,0 +1,79 @@
+API-Bank: controlled popularity / TF-IDF / SentenceTransformer x memory off/on
+
+WHAT CHANGED
+- Primary metric is joint_pair_accuracy: both APIs must be correct.
+- Lambda is now selected on VALIDATION joint pair accuracy (previously target top-1).
+  Therefore new memory results may differ from the earlier experiment.
+- Supporting metrics: target_top1_accuracy and target_top5_accuracy.
+- Popularity is normalized target frequency in memory EPISODES, with no test labels.
+- All three base methods use the SAME TF-IDF memory retrieval (top 3 episodes).
+- All six conditions use the SAME TF-IDF graph source ranking.
+- Only base target scoring changes. Scores are used as defined: frequency fractions,
+  TF-IDF cosine, or encoder cosine. Lambda is separately validation-selected because
+  these score distributions differ. Do not interpret lambda as a percentage.
+- Memory is frozen. Conversation split is 60/20/20. Exact duplicates grouped.
+- API/pair overlap is allowed: this is adaptation, not unseen-pair generalization.
+- Gold missing-parameter labels are supplied. Heuristic dependencies need auditing.
+- Shared metric does NOT make results comparable to historical zero-shot results.
+  The historical joint decoder has not been rerun under this new evaluation.
+
+FILES
+memory_core.py: parser/dependency imports, grouped splits, lexical vectors,
+  episode voting, graph filtering/source selection and pair-cluster bootstrap.
+tooldial_apibank_memory.py: one matched split, all chosen base methods, validation
+  lambda selection, primary/supporting metrics, per-case and per-pair reports.
+run_apibank_memory_splits.py: seeds 0..9 by default; same splits for all methods;
+  creates per_split.csv, comparison.csv, summary.json and seed-level JSON files.
+test_controls.py: tests label isolation, baseline regression and matched cases.
+requirements.txt: NumPy, Matplotlib (existing converter dependency), and encoder.
+project/: original parser/retrieval utilities and required API-Bank data/graph.
+
+CLOUD SHELL
+Upload apibank_memory_comparison.zip, then run:
+  python3 -m zipfile -e apibank_memory_comparison.zip .
+  cd apibank_memory_comparison
+  python3 -m venv .venv
+  source .venv/bin/activate
+  python -m pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+  python -m pip install --no-cache-dir -r requirements.txt
+  python test_controls.py --project-dir ./project
+  python run_apibank_memory_splits.py --project-dir ./project
+
+Default encoder is pretrained sentence-transformers/all-MiniLM-L6-v2, downloaded
+on first use. It is not trained by these scripts. Encoder embeddings are cached
+across seeds without using labels. The TF-IDF vocabulary is refitted per split.
+Changing a local model's files requires clearing its cache or a new output folder.
+No silent fallback occurs if encoder loading fails.
+
+To test the project's existing SOURCE-tuned model instead:
+  python run_apibank_memory_splits.py --project-dir ./project \
+    --methods sentence_transformer \
+    --encoder ./project/output/encoder_finetuned --out-dir comparison_source_tuned
+The main fine-tuned model is bundled at project/output/encoder_finetuned/.
+Its actual weights were copied and hash-checked against the supplied December 3 ZIP.
+Training results are preserved in project/output/finetune_results.json.
+This command runs the fine-tuned encoder with memory OFF and ON on the same seeds.
+Popularity and TF-IDF need not be rerun; their scores are unchanged by --encoder.
+The model was tuned for SOURCE selection; its target performance must be measured.
+Use a fresh output folder for each encoder to keep results separate.
+
+If testing only lightweight methods:
+  python -m pip install numpy matplotlib
+  python run_apibank_memory_splits.py --project-dir ./project \
+    --methods popularity tfidf --out-dir comparison_lexical
+
+Output folder must be empty or new to prevent mixing old and new runs.
+Download after completion:
+  cloudshell download comparison_results/summary.json comparison_results/comparison.csv
+
+INTERPRETATION
+comparison.csv has six rows for the full experiment. Values are fractions (0.3=30%).
+Means give each split equal weight. Ten overlapping splits measure sensitivity;
+their standard deviation is NOT an independent-sample confidence interval.
+Seed reports include approximate paired pair-cluster bootstrap intervals, popularity
+counts, source counts, case predictions/neighbors, and per-dependency-pair metrics.
+
+VERIFICATION COMPLETED LOCALLY
+Popularity and TF-IDF ran successfully over seeds 0..9; control tests passed.
+SentenceTransformer's real inference path has NOT been executed locally because
+sentence-transformers is not installed. Run the full experiment in Cloud Shell.

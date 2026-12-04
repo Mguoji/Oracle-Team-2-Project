@@ -1,0 +1,815 @@
+[
+  {
+    "source": "AppointmentRegistration",
+    "target": "CancelRegistration",
+    "edges": [
+      {
+        "output_field": "appointment_id",
+        "output_object_ad": "appointment id",
+        "input_field": "appointment_id",
+        "input_object_ad": "appointment id",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "AppointmentRegistration",
+    "target": "ModifyRegistration",
+    "edges": [
+      {
+        "output_field": "appointment_id",
+        "output_object_ad": "appointment id",
+        "input_field": "appointment_id",
+        "input_object_ad": "appointment id",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "GetUserToken",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "username",
+        "input_object_ad": "username",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "RegisterUser",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "username",
+        "input_object_ad": "username",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "AccountInfo",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "username",
+        "input_object_ad": "username",
+        "keyword_similarity": 0.809218,
+        "description_similarity": 0.809218,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "PersonalInfoUpdate",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "username",
+        "input_object_ad": "username",
+        "keyword_similarity": 0.809218,
+        "description_similarity": 0.809218,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "UserWatchedMovies",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "user_name",
+        "input_object_ad": "user name",
+        "keyword_similarity": 0.809218,
+        "description_similarity": 0.809218,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "CheckToken",
+    "target": "UserMoviePreferences",
+    "edges": [
+      {
+        "output_field": "username",
+        "output_object_ad": "username",
+        "input_field": "user_name",
+        "input_object_ad": "user name",
+        "keyword_similarity": 0.809218,
+        "description_similarity": 0.809218,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "AddAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "AddAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "AddMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "AddReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "CheckToken",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "DeleteAccount",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "DeleteAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "DeleteAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "DeleteMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "DeleteReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "ModifyAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "ModifyAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "ModifyMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "ModifyPassword",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "ModifyReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "QueryAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "QueryAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "QueryBalance",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "QueryMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetUserToken",
+    "target": "QueryReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "AddAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "AddAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "AddMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "AddReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "CheckToken",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "DeleteAccount",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "DeleteAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "DeleteAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "DeleteMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "DeleteReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "ModifyAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "ModifyAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "ModifyMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "ModifyPassword",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "ModifyReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "QueryAgenda",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "QueryAlarm",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "QueryBalance",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "QueryMeeting",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "RegisterUser",
+    "target": "QueryReminder",
+    "edges": [
+      {
+        "output_field": "token",
+        "output_object_ad": "token",
+        "input_field": "token",
+        "input_object_ad": "token",
+        "keyword_similarity": 0.952966,
+        "description_similarity": 0.952966,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "QueryScene",
+    "target": "ModifyScene",
+    "edges": [
+      {
+        "output_field": "devices",
+        "output_object_ad": "devices",
+        "input_field": "devices",
+        "input_object_ad": "devices",
+        "keyword_similarity": 1.0,
+        "description_similarity": 1.0,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "Geocoding",
+    "target": "GetWeatherForCoordinates",
+    "edges": [
+      {
+        "output_field": "latitude",
+        "output_object_ad": "latitude",
+        "input_field": "latitude",
+        "input_object_ad": "latitude",
+        "keyword_similarity": 0.88238,
+        "description_similarity": 0.88238,
+        "lcs_similarity": 1.0
+      },
+      {
+        "output_field": "longitude",
+        "output_object_ad": "longitude",
+        "input_field": "longitude",
+        "input_object_ad": "longitude",
+        "keyword_similarity": 0.92581,
+        "description_similarity": 0.92581,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "Geocoding",
+    "target": "NearbyRestaurants",
+    "edges": [
+      {
+        "output_field": "latitude",
+        "output_object_ad": "latitude",
+        "input_field": "latitude",
+        "input_object_ad": "latitude",
+        "keyword_similarity": 0.88238,
+        "description_similarity": 0.88238,
+        "lcs_similarity": 1.0
+      },
+      {
+        "output_field": "longitude",
+        "output_object_ad": "longitude",
+        "input_field": "longitude",
+        "input_object_ad": "longitude",
+        "keyword_similarity": 0.92581,
+        "description_similarity": 0.92581,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "GetWeatherForCoordinates",
+    "target": "ClothingRecommendation",
+    "edges": [
+      {
+        "output_field": "humidity",
+        "output_object_ad": "humidity",
+        "input_field": "humidity",
+        "input_object_ad": "humidity",
+        "keyword_similarity": 0.846213,
+        "description_similarity": 0.846213,
+        "lcs_similarity": 1.0
+      }
+    ]
+  },
+  {
+    "source": "UserMoviePreferences",
+    "target": "MovieRecommendations",
+    "edges": [
+      {
+        "output_field": "preferences",
+        "output_object_ad": "preferences",
+        "input_field": "preferences",
+        "input_object_ad": "preferences",
+        "keyword_similarity": 0.861747,
+        "description_similarity": 0.861747,
+        "lcs_similarity": 1.0
+      }
+    ]
+  }
+]
